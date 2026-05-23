@@ -1,0 +1,8 @@
+# Data files (large downloads, not tracked in git)
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
